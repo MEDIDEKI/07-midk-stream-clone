@@ -1,0 +1,1 @@
+window.zenscroll={setup:function(){return {edgeOffset:0}},toY:function(y){window.scrollTo({top:y,behavior:"smooth"})},to:function(e){e&&e.scrollIntoView({behavior:"smooth"})}};
